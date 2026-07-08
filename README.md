@@ -1,5 +1,5 @@
 
-💫 Hi 👋, I'm Shrey Sharma
+💫 𝗛𝗶 👋, 𝗜'𝗺 𝗦𝗵𝗿𝗲𝘆 𝗦𝗵𝗮𝗿𝗺𝗮
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/shrey-sharma-587367276) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreysharma5319@gmail.com) 
 
